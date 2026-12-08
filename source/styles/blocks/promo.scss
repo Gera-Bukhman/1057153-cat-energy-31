@@ -1,279 +1,147 @@
 .promo {
-  display: flex;
-  flex-direction: column;
-
-  margin: 0;
-  padding-top: 20px;
-
-  background-color: $color-white;
-  background-image:
-    linear-gradient(
-      rgba(104, 183, 56, 0.85),
-      rgba(104, 183, 56, 0.85)
-    ),
-    url("../../images/index-background-desktop 2@1x.png");
+  position: relative;
+  z-index: 0;
+  padding-block: 25px 0;
+  background-image: linear-gradient(rgba(104, 183, 56, 0.85), rgba(104, 183, 56, 0.85)), url("../../images/index-background-desktop 2@1x.png");
   background-repeat: no-repeat;
   background-position: top center;
   background-size: 100% 305px;
 
-  overflow: hidden;
-
   @media (min-width: 768px) {
-    padding-top: 0;
-
-    background-color: $color-white;
-    background-image: none;
+    padding-top: 37px;
+    background: none;
   }
 
   @media (min-width: 1440px) {
-    min-height: 564px;
-
-    background-color: transparent;
-    background-image: none;
+    padding-top: 25px;
   }
 }
 
 .promo__wrapper {
   display: flex;
   flex-direction: column;
-  align-items: center;
-
-  padding-left: 20px;
-  padding-right: 20px;
+  gap: 0;
 
   @media (min-width: 768px) {
-    align-items: flex-start;
-    width: 100%;
-
-    padding-left: 30px;
-    padding-right: 30px;
+    position: relative;
+    gap: 0;
+    padding-bottom: 524px;
   }
 
   @media (min-width: 1440px) {
-    position: relative;
-
     flex-direction: row;
     align-items: flex-start;
-
-    width: 1220px;
-    margin: 0 auto;
-
-    padding-left: 0;
-    padding-right: 0;
+    padding-inline: 80px 0;
+    padding-bottom: 133px;
   }
 }
 
 .promo__info {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  width: 100%;
+  display: contents;
+  color: $color-white;
+  text-align: center;
 
   @media (min-width: 768px) {
+    display: flex;
+    flex-direction: column;
     align-items: flex-start;
-
-    width: 570px;
-
-    margin-top: 30px;
+    padding-left: 90px;
+    color: $color-black;
+    text-align: left;
+    position: relative;
+    z-index: 1;
   }
 
   @media (min-width: 1440px) {
-    align-items: flex-start;
-
-    width: 570px;
-    flex-shrink: 0;
-
-    margin-top: 95px;
-    margin-right: -120px;
+    flex: 0 1 500px;
+    min-width: 0;
+    padding: 90px 0 0;
   }
 }
 
 .promo__title {
-  margin: 5px 0 25px;
-
-  font-weight: 400;
-  color: $color-white;
-  text-align: center;
+  order: 0;
   font-size: 36px;
-  line-height: 36px;
+  line-height: 1;
+  font-weight: 400;
+  overflow-wrap: anywhere;
 
   @media (min-width: 768px) {
-    width: 570px;
-    margin-left: 90px;
-
-    color: $color-black;
-    text-align: left;
-
+    max-width: 570px;
     font-size: 60px;
-    line-height: 60px;
-  }
-
-  @media (min-width: 1440px) {
-    width: 450px;
-
-    margin: 0 0 25px 80px;
-
-    color: $color-black;
-    text-align: left;
-
-    font-size: 60px;
-    line-height: 60px;
   }
 }
 
 .promo__text {
-  margin: 0;
-
+  order: 1;
+  margin-top: 25px;
   font-size: 14px;
-  line-height: 14px;
-  font-weight: 400;
-
-  color: $color-white;
-  text-align: center;
+  line-height: 1;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
 
   @media (min-width: 768px) {
-    margin-left: 90px;
-    margin-top: 15px;
-    color: $color-black;
-    text-align: left;
-
+    margin-top: 40px;
     font-size: 20px;
-    line-height: 20px;
-  }
-
-  @media (min-width: 1440px) {
-    margin: 10px 0 0 80px;
-
-    color: $color-black;
-    text-align: left;
-
-    font-size: 20px;
-    line-height: 20px;
   }
 }
 
 .promo__visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  width: 100%;
+  order: 2;
+  min-width: 0;
+  padding-top: 30px;
 
   @media (min-width: 768px) {
-    position: relative;
-
-    width: 709px;
-    height: 609px;
-
-    margin-top: 10px;
-  }
-
-  @media (min-width: 1440px) {
-    position: static;
-    margin-top: 15px;
-
-    width: 552px;
-    height: 499px;
-
-    flex-shrink: 0;
+    padding-top: 0;
   }
 
   @media (min-width: 768px) and (max-width: 1439px) {
-    height: 595px;
+    position: absolute;
+    inset: auto 0 0;
+  }
+
+  @media (min-width: 1440px) {
+    position: absolute;
+    inset: 0 auto auto 37%;
+    width: 552px;
   }
 }
 
 .promo__image-can {
   display: block;
-
-  width: 280px;
-
-  margin: 30px auto 0;
-
-  @media (min-width: 768px) {
-    width: 709px;
-    height: 609px;
-
-    margin: 0;
-  }
-
-  @media (min-width: 1440px) {
-    display: block;
-
-    width: 552px;
-    height: 499px;
-
-    margin: 0;
-  }
+  width: 100%;
 }
 
 .promo__can {
-  display: block;
-
   width: 100%;
   height: auto;
 }
 
 .promo__button {
+  order: 3;
   display: block;
-
-  width: 100%;
-
-  margin: 0;
-  padding: 10px 0;
-
-  border: none;
-
+  padding: 10px 20px;
   background-color: $color-green;
-
   color: $color-white;
   text-align: center;
   text-decoration: none;
   text-transform: uppercase;
-
   font-size: 16px;
   line-height: 20px;
-  font-weight: 400;
+  overflow-wrap: anywhere;
+
+  @media (max-width: 767px) {
+    margin-top: 5px;
+  }
 
   @media (min-width: 768px) {
-    position: absolute;
-    top: 40px;
-    left: 90px;
-
-    width: 244px;
-    height: 52px;
-
-    margin: 0;
-    padding: 16px 0;
-
+    margin-top: 48px;
+    padding: 16px 26px;
     font-size: 20px;
-    line-height: 20px;
+    line-height: 24px;
   }
 
   @media (min-width: 1440px) {
-    position: absolute;
-
-    top: 322px;
-
-    width: 244px;
-    height: 52px;
-
-    left: 80px;
-    padding: 16px 0;
-
-    font-size: 20px;
-    line-height: 20px;
-  }
-
-  @media (max-width: 767px) {
-    margin-block: 4px;
-  }
-
-  @media (min-width: 768px) and (max-width: 1439px) {
-    top: 35px;
-    height: 54px;
-    padding-block: 17px;
+    margin-top: 40px;
   }
 }

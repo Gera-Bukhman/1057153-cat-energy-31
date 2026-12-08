@@ -4,8 +4,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  height: 290px;
-  padding: 60px 30px 0;
+  padding: 60px 20px 43px;
   background-color: $color-green;
   overflow: hidden;
   margin-top: 35px;
@@ -13,13 +12,14 @@
   @media (min-width: 768px) and (max-width: 1439px) {
     flex-direction: row;
     justify-content: space-between;
-    height: 200px;
-    margin-top: 70px;
-    padding: 0 77px;
+
+    margin-top: 62px;
+    padding: 60px;
   }
 
   @media (min-width: 1440px) {
     margin-top: 0;
+    padding-bottom: 40px;
   }
 }
 
@@ -79,5 +79,5 @@
 
 .gift__text-line {
   display: block;
-  white-space: nowrap;
+  white-space: normal;
 }

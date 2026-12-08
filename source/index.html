@@ -65,7 +65,7 @@
 
   <main class="main-container">
     <section class="promo">
-      <div class="promo__wrapper">
+      <div class="promo__wrapper container">
 
         <div class="promo__info">
           <h1 class="promo__title">
@@ -75,6 +75,10 @@
           <p class="promo__text">
             Занялся собой? Займись котом!
           </p>
+
+        <a class="promo__button button" href="catalog.html">
+          Подобрать программу
+        </a>
         </div>
 
         <div class="promo__visual">
@@ -87,40 +91,40 @@
             <img class="promo__can" src="images/index-can-mobile-1@1x.png" srcset="images/index-can-mobile-1@2x.png 2x" width="280" height="270" alt="Банка корма Cat Energy">
           </picture>
 
-          <a class="promo__button button" href="catalog.html">
-            Подобрать программу
-          </a>
-
         </div>
 
       </div>
     </section>
 
-    <section class="programs">
+    <section class="programs container">
 
       <ul class="programs__list">
         <li class="programs__item programs__item--slim">
-          <h2 class="programs__title">похудение</h2>
-          <p class="programs__paragraph">
-            Ваш кот весит больше собаки и почти утратил способность лазить по деревьям? Пора на диету! Cat Energy Slim поможет вашему питомцу сбросить лишний вес.
-          </p>
-          <a class="programs__link" href="catalog.html">
-            каталог slim
-          </a>
+          <div class="programs__content">
+            <h2 class="programs__title">похудение</h2>
+            <p class="programs__paragraph">
+              Ваш кот весит больше собаки и почти утратил способность лазить по деревьям? Пора на диету! Cat Energy Slim поможет вашему питомцу сбросить лишний вес.
+            </p>
+            <a class="programs__link" href="catalog.html">
+              каталог slim
+            </a>
+          </div>
         </li>
         <li class="programs__item programs__item--pro">
-          <h2 class="programs__title">Набор массы</h2>
-          <p class="programs__paragraph">
-            Заработать авторитет среди дворовых котов и даже собак? Серия Cat Energy Pro поможет вашему коту нарастить необходимые мышцы!
-          </p>
-          <a class="programs__link" href="catalog.html">
-            каталог pro
-          </a>
+          <div class="programs__content">
+            <h2 class="programs__title">Набор массы</h2>
+            <p class="programs__paragraph">
+              Заработать авторитет среди дворовых котов и даже собак? Серия Cat Energy Pro поможет вашему коту нарастить необходимые мышцы!
+            </p>
+            <a class="programs__link" href="catalog.html">
+              каталог pro
+            </a>
+          </div>
         </li>
       </ul>
     </section>
 
-    <section class="advantages">
+    <section class="advantages container">
       <h2 class="advantages__title">как это работает</h2>
       <ul class="advantages__list">
 
@@ -153,42 +157,48 @@
     </section>
 
     <section class="example">
-      <div class="example__container">
+      <div class="example__heading container">
+        <h2 class="example__title">Живой пример</h2>
+      </div>
+      <div class="example__body">
+        <div class="example__container container">
 
-        <div class="example__content">
-          <h2 class="example__title">Живой пример</h2>
-          <p class="example__paragraph">Борис сбросил 5 кг за 2 месяца, просто заменив свой обычный корм на Cat Energy Slim. Отличный результат без изнуряющих тренировок! При этом он не менял своих привычек и по-прежнему спит по 16 часов в день.</p>
+          <div class="example__content container">
+            <p class="example__paragraph">Борис сбросил 5 кг за 2 месяца, просто заменив свой обычный корм на Cat Energy Slim. Отличный результат без изнуряющих тренировок! При этом он не менял своих привычек и по-прежнему спит по 16 часов в день.</p>
 
-          <ul class="example__list">
-            <li class="example__item">
-              <h3 class="example__item-title">5 кг</h3>
-              <p class="example__item-text">снижение веса</p>
-            </li>
+            <ul class="example__list">
+              <li class="example__item">
+                <h3 class="example__item-title">5 кг</h3>
+                <p class="example__item-text">снижение веса</p>
+              </li>
 
-            <li class="example__item">
-              <h3 class="example__item-title">60 дней</h3>
-              <p class="example__item-text">затрачено времени</p>
-            </li>
-          </ul>
+              <li class="example__item">
+                <h3 class="example__item-title">60 дней</h3>
+                <p class="example__item-text">затрачено времени</p>
+              </li>
+            </ul>
 
-          <p class="example__paragraph-title">Затраты на питание:
-            <span class="example__price-value">15 000 руб.</span>
-          </p>
+            <p class="example__paragraph-title">Затраты на питание:
+              <span class="example__price-value">15 000 руб.</span>
+            </p>
+          </div>
+          <div class="example__visual">
+            <div class="example__slider container">
+              <picture class="example__image example__image--before">
+                <source media="(min-width: 1440px)" type="image/png" srcset="images/cat-before-tablet@1x.png 1x, images/cat-before-tablet@2x.png 2x">
+                <source media="(min-width: 768px)" type="image/png" srcset="images/cat-before-tablet@1x.png 1x, images/cat-before-tablet@2x.png 2x">
+                <img class="example__cat" src="images/cat-before-mobile@1x.png" srcset="images/cat-before-mobile@2x.png 2x" width="140" height="256" alt="Кот до похудения">
+              </picture>
+
+              <picture class="example__image example__image--after">
+                <source media="(min-width: 1440px)" type="image/png" srcset="images/cat-after-tablet@1x.png 1x, images/cat-after-tablet@2x.png 2x">
+                <source media="(min-width: 768px)" type="image/png" srcset="images/cat-after-tablet@1x.png 1x, images/cat-after-tablet@2x.png 2x">
+                <img class="example__cat" src="images/cat-after-mobile@1x.png" srcset="images/cat-after-mobile@2x.png 2x" width="140" height="256" alt="Кот после похудения">
+              </picture>
+            </div>
+          </div>
+
         </div>
-        <div class="example__slider">
-          <picture class="example__image example__image--before">
-            <source media="(min-width: 1440px)" type="image/png" srcset="images/cat-before-tablet@1x.png 1x, images/cat-before-tablet@2x.png 2x">
-            <source media="(min-width: 768px)" type="image/png" srcset="images/cat-before-tablet@1x.png 1x, images/cat-before-tablet@2x.png 2x">
-            <img class="example__cat" src="images/cat-before-mobile@1x.png" srcset="images/cat-before-mobile@2x.png 2x" width="140" height="256" alt="Кот до похудения">
-          </picture>
-
-          <picture class="example__image example__image--after">
-            <source media="(min-width: 1440px)" type="image/png" srcset="images/cat-after-tablet@1x.png 1x, images/cat-after-tablet@2x.png 2x">
-            <source media="(min-width: 768px)" type="image/png" srcset="images/cat-after-tablet@1x.png 1x, images/cat-after-tablet@2x.png 2x">
-            <img class="example__cat" src="images/cat-after-mobile@1x.png" srcset="images/cat-after-mobile@2x.png 2x" width="140" height="256" alt="Кот после похудения">
-          </picture>
-        </div>
-
       </div>
     </section>
 
